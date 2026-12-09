@@ -1,0 +1,98 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+.venv*/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Python testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+.cache/
+.ipynb_checkpoints/
+
+# Node and frontend builds
+node_modules/
+build/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Keep package lock files; they should be committed
+# (Do not ignore package-lock.json, yarn.lock, or pnpm-lock.yaml.)
+
+# Runtime databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated RAG storage
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/faiss_index/*
+!backend/storage/faiss_index/.gitkeep
+backend/app/data/vector_store/
+backend/app/data/documents/
+backend/app/data/chat_history.db*
+*.faiss
+*.pkl
+
+# Downloaded models and caches
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+huggingface/
+huggingface_cache/
+.cache/
+
+# Logs
+*.log
+logs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
